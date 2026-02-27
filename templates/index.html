@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KPRIET Premium AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="light">
+
+<div class="gradient-bg"></div>
+
+<nav class="navbar">
+    <h2>KPRIET</h2>
+    <label class="switch">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider"></span>
+    </label>
+</nav>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Courses</h3>
+        <ul id="courseList"></ul>
+    </div>
+
+    <div class="chat-section">
+        <div class="chat-wrapper">
+            <h1>KPRIET AI Assistant</h1>
+            <div id="chatbox"></div>
+
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Ask something...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer class="footer">
+    © 2026 KPRIET | Premium Mode
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

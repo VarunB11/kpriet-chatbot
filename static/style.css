@@ -1,0 +1,201 @@
+/* ========================= */
+/* BACKGROUND IMAGE */
+/* ========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+
+    background: url("/static/kpr.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Soft Light Gradient Overlay */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.65),
+        rgba(240,248,255,0.55)
+    );
+    z-index: -3;
+}
+
+/* Logo Watermark Overlay */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("/static/kpr.jpg") no-repeat center;
+    background-size: 280px;
+    opacity: 0.08;
+    z-index: -2;
+}
+
+/* ========================= */
+/* THEME VARIABLES */
+/* ========================= */
+
+body.light {
+    --card-bg: rgba(255,255,255,0.75);
+    --text-color: #222;
+}
+
+body.dark {
+    --card-bg: rgba(0,0,0,0.65);
+    --text-color: #ffffff;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    backdrop-filter: blur(25px);
+    background: var(--card-bg);
+    color: var(--text-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ========================= */
+/* LAYOUT */
+/* ========================= */
+
+.container {
+    display: flex;
+    height: calc(100vh - 120px);
+}
+
+/* ========================= */
+/* SIDEBAR */
+/* ========================= */
+
+.sidebar {
+    width: 280px;
+    backdrop-filter: blur(35px);
+    background: var(--card-bg);
+    padding: 20px;
+    overflow-y: auto;
+    color: var(--text-color);
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.3);
+    transition: 0.3s ease;
+}
+
+.sidebar li:hover {
+    transform: translateX(10px) scale(1.05);
+    background: linear-gradient(45deg, #6C2BD9, #00E5A8);
+    color: white;
+}
+
+/* ========================= */
+/* CHAT SECTION */
+/* ========================= */
+
+.chat-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-wrapper {
+    width: 600px;
+    backdrop-filter: blur(40px);
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    color: var(--text-color);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+#chatbox {
+    height: 320px;
+    overflow-y: auto;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    background: rgba(255,255,255,0.3);
+}
+
+.user {
+    text-align: right;
+    color: #00b894;
+    margin: 6px 0;
+}
+
+.bot {
+    text-align: left;
+    color: #6C2BD9;
+    margin: 6px 0;
+}
+
+/* ========================= */
+/* INPUT AREA */
+/* ========================= */
+
+.input-area {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    margin-left: 8px;
+    border-radius: 10px;
+    border: none;
+    background: #6C2BD9;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00E5A8;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    backdrop-filter: blur(25px);
+    background: var(--card-bg);
+    color: var(--text-color);
+}
